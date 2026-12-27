@@ -1,0 +1,14 @@
+{
+  "id": "dp_pump",
+  "title": "DP6 Dewatering Pump",
+  "description": "Tow it in, lay both hoses and drain a wet pit. Press 2 then Tab for Pipe.",
+  "info": "Single player   /   One pump per site",
+  "kind": "native",
+  "extendedLuau": true,
+  "version": "0.1.0",
+  "beta": false,
+  "workshop": "",
+  "repository": "dirttown-dewatering-pump",
+  "warning": "Single player only. Use one DP6 per site. Hoses reset when you reload. Stow them before towing. Remove the pump before joining multiplayer.",
+  "sha256": "8bf6d65a9d3011d4abee6dd3b02f9115d1339e41b95923c18b81e5b5c2ec60b7"
+}
