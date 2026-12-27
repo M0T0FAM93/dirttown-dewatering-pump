@@ -1,6 +1,6 @@
 # DP6 Dewatering Pump
 
-![DP6 moving water between two pits in Dirt Town](game.jpg)
+![DP6 moving water between two pits in Dirt Town](game.png)
 
 **Single player only • One pump per site**
 
