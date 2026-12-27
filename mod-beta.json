@@ -1,0 +1,14 @@
+{
+  "id": "dp_pump",
+  "title": "DP6 Dewatering Pump",
+  "description": "Both players need this beta. Press 2 then Tab for Pipe. F at the gauges starts or stops the pump.",
+  "info": "Multiplayer test   /   One pump per site",
+  "kind": "native",
+  "extendedLuau": true,
+  "version": "0.2.0",
+  "beta": true,
+  "workshop": "",
+  "repository": "dirttown-dewatering-pump",
+  "warning": "Use 0.2.0 on both PCs. One trailer per site. Stow hoses before towing. Hoses reset on reload. The host pumped water in a Steam session. A second PC still needs to verify controls and water sync. The plug-in reads connection numbers from the current Dirt Town run log and uses a separate Steam channel for pump controls and hose positions.",
+  "sha256": "288571a8780f873757a012014c4525c4a4c832e6f3bbe8ce337d31f2ec5a1b6d"
+}
